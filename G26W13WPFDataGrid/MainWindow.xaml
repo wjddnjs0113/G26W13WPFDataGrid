@@ -3,8 +3,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="건담 목록" Height="420" Width="720">
     <DockPanel Margin="16">
-        <Button DockPanel.Dock="Bottom" Content="추가" Click="OnAdd" />
-        <DataGrid x:Name="GundamGrid"
+        <Button DockPanel.Dock="Bottom" Content="추가" Command="{Binding AddCommand}" />
+        <DataGrid ItemsSource="{Binding Gundams}"
                   IsReadOnly="True" CanUserAddRows="False" />
     </DockPanel>
 </Window>
